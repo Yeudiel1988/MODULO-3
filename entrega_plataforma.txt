@@ -1,0 +1,14 @@
+Asignación Módulo 3 – Biblioteca personal con MariaDB y SQLAlchemy
+
+Se adjunta repositorio en GitHub con la solución del módulo 3.
+
+El repositorio incluye:
+- aplicación en Python con menú interactivo
+- conexión a MariaDB
+- uso de ORM con SQLAlchemy
+- archivo requirements.txt
+- archivo README.md con instrucciones de instalación, configuración y ejecución
+- archivo SQL para crear la base de datos
+
+Enlace del repositorio:
+[AQUÍ PEGAR EL LINK DE GITHUB]
